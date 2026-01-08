@@ -1,0 +1,11 @@
+Copyright 2019 Robert Winkler
+Licensed under the Apache License, Version 2.0 (the "License");
+http://www.apache.org/licenses/LICENSE-2.0
+
+Original project: resilience4j- https://github.com/resilience4j/resilience4j
+
+------------------------------------------------------------------
+Modifications made by EIS Group:
+- s1.2.0-e1 - propagate reactive thread locals from reactive context to http client, fix reactive context lost in resielence4j operators
+
+https://github.com/eis-group-opensource/resilience4j-rxjava2
